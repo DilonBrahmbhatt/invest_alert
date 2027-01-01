@@ -1,0 +1,47 @@
+**1. What the market did this week**
+Indian benchmark indices ended the week essentially flat. The Nifty 50 rose +0.08% to close at 25,300.85 (+1.26% vs its 50-day average), while the Sensex edged up +0.05% to 82,216.26 (+1.31% vs 50-day average). Bank Nifty dipped -0.13% to 62,897.35. Volatility increased, with the India VIX rising +4.92% to 13.28 (though still -13.28% relative to its 50-day average). 
+
+Globally, the S&P 500 dropped -2.22% to 7,265.61. In commodities and currencies, Brent crude fell -0.52% to $90.33, Gold slipped -1.37% to $3,596.70, and the USD/INR rose +0.83% to 93.62, showing rupee weakness.
+
+**2. Why**
+*Confirmed news from headlines:*
+- Hawkish US Federal Reserve minutes were cited across news reports, raising fears of further interest rate hikes and pressuring global equities.
+- Foreign Institutional Investors (FIIs) net bought ₹1,298 crore on 28 December after selling ₹13,805 crore between 21 and 24 December (during which DIIs bought ₹13,358 crore).
+- Headwinds for the currency were reported, with headlines noting the Indian rupee fell under pressure from oil prices, outflows, and dollar demand.
+- Forecasts showed mixed views on India's growth, with survey headlines citing GDP projections between 7.0% and 7.5% alongside inflation concerns. 
+*(Note: Because only headline titles are available, the full context, methodology, and verified details of these reports remain unclear.)*
+
+*Market interpretation:*
+Indian equities remained remarkably resilient compared to US markets (S&P 500 down -2.22%). The modest pause in heavy foreign outflows provided support. However, rising domestic volatility (+4.92% in VIX) and currency depreciation past 93.60 show that investors remain cautious in the face of external global pressures.
+
+**3. Sectors: strong and weak**
+*Strong sectors:*
+- **Nifty Auto:** Up +1.32% to 28,290.85 (+2.39% vs 50-day average), leading sectoral gains despite headlines reporting that stocks like Ashok Leyland and Tata Motors PV hit 52-week lows earlier in the week.
+- **Nifty IT:** Rose +1.12% to 31,936.40, even as headlines suggested muted demand and furloughs would weigh on December quarter earnings.
+
+*Weak sectors:*
+- **Nifty Metal:** Down -1.69% to 11,218.30 (-5.68% vs 50-day average), posting the largest weekly decline.
+- **Nifty Pharma:** Fell -0.74% to 31,244.40 (+7.28% vs 50-day average).
+- **Nifty FMCG:** Slipped -0.27% to 47,446.10.
+- **Bank Nifty:** Fell -0.13% to 62,897.35.
+
+**4. Next week: scenarios**
+- **Bullish Scenario:**
+  - *Trigger:* Sustained daily net buying by FIIs and Nifty breaking out above its current consolidation band.
+  - *Confidence:* Low (given weak global cues and a pressured rupee).
+- **Base Scenario:**
+  - *Trigger:* Rangebound index movement, with Nifty holding close to 25,300 and Brent crude staying around $90.
+  - *Confidence:* Medium.
+- **Bearish Scenario:**
+  - *Trigger:* S&P 500 selling spills over, or USD/INR extends gains above 93.62 alongside another jump in India VIX.
+  - *Confidence:* Medium.
+
+**5. Risks and events to watch**
+- **Macro Data:** Upcoming IIP data releases in India.
+- **Global Interest Rates:** Continued market reaction to hawkish US Fed minutes.
+- **Currency & Crude:** USD/INR movements at 93.62 and Brent crude at $90.33, which headlines highlight as a key risk for domestic inflation and the rupee.
+- **Geopolitics and Trade:** Headlines note US-China chip curbs and US-Cuba tensions.
+- **Sector Triggers:** Auto sales reports and Nifty monthly expiry highlighted in upcoming triggers.
+
+**6. Check last week's report: what was right and wrong**
+There was no report last week to evaluate.
