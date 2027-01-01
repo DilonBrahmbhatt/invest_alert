@@ -32,8 +32,12 @@ def get(s, path):
     return r.json()
 
 def price(s, sym):
-    q = get(s, "/api/quote-equity?symbol=" + requests.utils.quote(sym))
-    return float(q["priceInfo"]["lastPrice"])
+    import yfinance as yf   # NSE blocks its quote API from GitHub
+    return float(yf.Ticker(sym + ".NS").history(period="5d")["Close"].dropna().iloc[-1])
+
+def dated(path, back, ahead):
+    d = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    return f"{path}&from_date={d - timedelta(back):%d-%m-%Y}&to_date={d + timedelta(ahead):%d-%m-%Y}"
 
 def send(subject, body):
     m = EmailMessage()
@@ -57,7 +61,7 @@ def main():
     s = session()
     found = []
 
-    for a in get(s, "/api/corporates-corporateActions?index=equities"):
+    for a in get(s, dated("/api/corporates-corporateActions?index=equities", 0, 45)):
         sym, subj = a.get("symbol", ""), a.get("subject", "")
         try:
             ex = datetime.strptime(a.get("exDate", ""), "%d-%b-%Y").date()
@@ -85,7 +89,7 @@ def main():
             found.append((key, {"type": kind, "symbol": sym, "detail": note,
                 "ex": str(ex), "buy": str(buy), "link": NSE + "/companies-listing/corporate-filings-actions"}))
 
-    for a in get(s, "/api/corporate-announcements?index=equities"):
+    for a in get(s, dated("/api/corporate-announcements?index=equities", 1, 0)):
         sym = a.get("symbol", "")
         text = f"{a.get('desc','')}. {a.get('attchmntText','')}"
         key = f"AN|{sym}|{a.get('an_dt','')}|{a.get('desc','')}"
