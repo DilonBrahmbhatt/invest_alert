@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ex-date alerts</title>
+<style>
+:root{--bg:#f3f6f4;--fg:#14261f;--line:#b9c9c1;--hi:#0b6b4f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#101b17;--fg:#e3eee8;--line:#345045;--hi:#62d3ac;color-scheme:dark}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:auto;padding:20px}
+li{list-style:none;border-top:1px solid var(--line);padding:14px 0}ul{padding:0}b{font-size:1.25rem}.buy{color:var(--hi);font-weight:600}a{color:var(--hi)}
+</style>
+<h1>Buy-before dates and company news</h1><p id="s">Loading…</p><ul id="l"></ul>
+<script>
+function el(t,x,p){const e=document.createElement(t);e.textContent=x;p.append(e);return e}
+async function load(){try{const d=await(await fetch('data.json?'+Date.now())).json();
+s.textContent='Last checked: '+(d.checked||'never')+(d.alerts.length?'':'. No alerts yet.');l.textContent='';
+for(const a of d.alerts){const i=el('li','',l);el('b',a.symbol+', '+a.type,i);el('div',a.detail,i);
+if(a.buy){el('div','Last day to buy: '+a.buy+' (ex-date '+a.ex+')',i).className='buy'}
+if(a.link.startsWith('https://'))el('a','Open official filing',i).href=a.link}}
+catch(e){s.textContent='Could not load alerts. Run the checker once, then refresh.'}}
+load();setInterval(load,60000)
+</script></html>
