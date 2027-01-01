@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests yfinance
-      - run: python -c "import checker as c; s=c.session(); a=c.get(s,'/api/corporates-corporateActions?index=equities'); n=c.get(s,'/api/corporate-announcements?index=equities'); print(len(a), a[:2]); print(len(n), n[:2]); print(c.price(s,'INFY'))"
+      - run: python -c "import checker as c; s=c.session(); print(len(c.get(s,c.dated('/api/corporates-corporateActions?index=equities',0,45)))); print(len(c.get(s,c.dated('/api/corporate-announcements?index=equities',1,0)))); print(c.price(s,'INFY'))"
         env:
           MAIL_USER: ${{ secrets.MAIL_USER }}
           MAIL_PASS: ${{ secrets.MAIL_PASS }}
