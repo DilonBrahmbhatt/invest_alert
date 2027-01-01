@@ -1,0 +1,22 @@
+name: weekly
+on:
+  schedule: [{cron: "23 12 * * 5"}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests yfinance
+      - run: python weekly.py
+        env:
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_PASS: ${{ secrets.MAIL_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add docs && (git diff --cached --quiet || (git commit -m weekly && git pull --rebase && git push))
